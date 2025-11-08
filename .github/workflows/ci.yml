@@ -102,3 +102,4 @@ jobs:
           tags: |
             ghcr.io/${{ steps.vars.outputs.owner }}/whoknows-app:latest
 
+
